@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mysta-dark: #0a0a0a;
+  --color-mysta-gold: #D4AF37;
+  --color-mysta-purple: #2E0249;
+  --color-mysta-cream: #F3E5AB;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-mysta-dark);
+    color: var(--color-mysta-cream);
+    font-family: var(--font-sans);
+    background-image: radial-gradient(circle at 50% 50%, #2E0249 0%, #0a0a0a 100%);
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-serif);
+    color: var(--color-mysta-gold);
+  }
+}

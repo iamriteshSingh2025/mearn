@@ -1,0 +1,16 @@
+import React from 'react';
+import Navbar from './components/Navbar';
+import Home from './pages/Home';
+
+function App() {
+  return (
+    <div className="min-h-screen bg-mysta-dark text-mysta-cream overflow-x-hidden">
+      <Navbar />
+      <main>
+        <Home />
+      </main>
+    </div>
+  );
+}
+
+export default App;
